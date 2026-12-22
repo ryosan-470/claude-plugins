@@ -24,6 +24,14 @@
       "version": "1.0.0",
       "keywords": ["websearch", "omniroute", "search"],
       "category": "utility"
+    },
+    {
+      "name": "gopls-mcp",
+      "source": "./plugins/gopls-mcp",
+      "description": "gopls の MCP サーバー (gopls mcp) を登録し、Go ワークスペースでの読み取り・編集手順をスキルとして提供する。gopls v0.20 以上が PATH に必要。",
+      "version": "1.0.0",
+      "keywords": ["go", "gopls", "mcp"],
+      "category": "development"
     }
   ]
 }
